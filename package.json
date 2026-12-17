@@ -1,0 +1,24 @@
+{
+  "name": "cv-to-circuit-json-boost-asio-wasm",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build:wasm": "node build-wasm.mjs",
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "@tscircuit/circuit-json-util": "^0.0.137",
+    "circuit-json": "^0.0.572",
+    "circuit-json-to-connectivity-map": "^0.0.38",
+    "circuit-json-to-kicad": "^0.0.15",
+    "circuit-to-svg": "^0.0.480",
+    "jszip": "^3.10.1",
+    "kicadts": "^0.0.67",
+    "schematic-symbols": "^0.0.252"
+  },
+  "devDependencies": {
+    "vite": "^5.4.0"
+  }
+}

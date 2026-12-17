@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CircuitVerse (.cv) to Circuit JSON (Boost.Asio Wasm)</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 900px; margin: 2rem auto; padding: 0 1rem; background: #0f172a; color: #f8fafc; }
+    .card { background: #1e293b; padding: 1.5rem; border-radius: 8px; margin-bottom: 1rem; }
+    button { background: #3b82f6; color: white; border: none; padding: 0.6rem 1.2rem; border-radius: 6px; cursor: pointer; font-weight: 600; margin-right: 0.5rem; }
+    button.secondary { background: #10b981; }
+    button:disabled { background: #475569; cursor: not-allowed; }
+    textarea { width: 100%; height: 320px; background: #020617; color: #38bdf8; font-family: monospace; padding: 0.75rem; border-radius: 6px; border: 1px solid #334155; }
+    .status { color: #94a3b8; font-size: 0.9rem; margin-top: 0.5rem; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2>CircuitVerse (.cv) → Circuit JSON (Boost.Asio Wasm)</h2>
+    <input type="file" id="cvFileInput" accept=".cv,.json" />
+    <div style="margin-top: 1rem;">
+      <button id="convertBtn" disabled>Convert via Boost.Asio Wasm</button>
+      <button id="downloadJsonBtn" disabled>Download circuit.json</button>
+      <button id="downloadZipBtn" class="secondary" disabled>Download KiCad / EasyEDA (.zip)</button>
+    </div>
+    <div id="status" class="status">Loading Boost.Asio WebAssembly module...</div>
+  </div>
+
+  <div class="card">
+    <h3>Generated Circuit JSON Output</h3>
+    <textarea id="outputArea" readonly placeholder="Converted Circuit JSON will appear here..."></textarea>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
